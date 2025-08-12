@@ -1,0 +1,85 @@
+2024/09/04 18:13:01 El módulo kernel está a la escucha en el puerto :0
+2024/09/04 18:25:27 El módulo kernel está a la escucha en el puerto :8003
+2024/09/04 18:34:21 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/04 18:51:53 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/04 18:52:08 El módulo kernel está a la escucha en el puerto :8003
+2024/09/04 18:52:59 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/04 18:54:32 El módulo kernel está a la escucha en el puerto :8003
+2024/09/04 18:54:32 respuesta del servidor: 200 OK
+2024/09/05 16:46:35 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 16:46:35 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:02:54 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:02:54 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:03:43 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:03:43 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:05:14 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:05:14 respuesta del servidor: 200 OK
+2024/09/05 17:07:56 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:07:56 respuesta del servidor: 200 OK
+2024/09/05 17:08:32 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:08:32 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:42:09 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:42:09 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:53:44 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 17:53:44 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 18:24:29 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 18:24:29 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 18:24:58 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 18:24:58 respuesta del servidor: 200 OK
+2024/09/05 22:17:55 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 22:17:55 Handshake exitoso con el servidor
+2024/09/05 22:17:55 respuesta del servidor: 200 OK
+2024/09/05 22:17:57 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/05 22:19:26 El módulo kernel está a la escucha en el puerto :8003
+2024/09/05 22:19:26 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:26 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:29 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:29 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:32 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:32 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:35 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:35 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:38 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:38 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:41 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:41 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:44 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:44 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:44 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/05 22:19:47 Handshake exitoso con el servidor
+2024/09/05 22:19:47 respuesta del servidor: 200 OK
+2024/09/11 17:14:37 El módulo kernel está a la escucha en el puerto :8003
+2024/09/11 17:14:37 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:37 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:40 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:40 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:43 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:43 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:46 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:46 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:49 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:49 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:52 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:52 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:55 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:55 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:58 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:58 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:01 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:01 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:04 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:04 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:07 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:07 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:10 Mensaje recibido {Mensaje:msj desde cpu}
+2024/09/11 17:15:10 Handshake exitoso con el servidor
+2024/09/11 17:15:10 respuesta del servidor: 200 OK
+2024/09/20 16:45:19 El módulo kernel está a la escucha en el puerto :8003
+2024/09/20 16:45:19 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/20 16:45:19 Handshake fallido, esperamos 3 segundos
+2024/09/20 16:45:22 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/20 16:45:22 Handshake fallido, esperamos 3 segundos
+2024/09/20 16:46:08 El módulo kernel está a la escucha en el puerto :8003
+2024/09/20 16:46:08 Handshake exitoso con el servidor
+2024/09/20 16:46:08 respuesta del servidor: 200 OK
+2024/09/20 16:46:08 Mensaje recibido {Mensaje:msj desde cpu}

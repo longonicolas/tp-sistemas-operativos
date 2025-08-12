@@ -1,0 +1,73 @@
+2024/09/04 18:13:27 json: cannot unmarshal string into Go struct field ModuleConfig.log_level of type int
+2024/09/04 18:14:11 El módulo memoria está a la escucha en el puerto :8002
+2024/09/04 18:24:00 El módulo memoria está a la escucha en el puerto :8004
+2024/09/04 18:52:15 El módulo memoria está a la escucha en el puerto :8004
+2024/09/05 16:51:07 El módulo memoria está a la escucha en el puerto :8004
+2024/09/05 16:51:07 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 17:42:13 El módulo memoria está a la escucha en el puerto :8004
+2024/09/05 17:42:13 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/09/05 18:38:32 El módulo memoria está a la escucha en el puerto :8004
+2024/09/05 18:38:32 respuesta del servidor: 200 OK
+2024/09/05 18:38:37 Mensaje recibido {Mensaje:msj desde filesystem}
+2024/09/05 22:19:21 El módulo memoria está a la escucha en el puerto :8004
+2024/09/05 22:19:21 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:21 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:24 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:24 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:27 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:27 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:30 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:30 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:33 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:33 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:34 Mensaje recibido {Mensaje:msj desde filesystem}
+2024/09/05 22:19:36 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:36 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:39 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:39 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:42 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/05 22:19:42 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:19:45 Handshake exitoso con el servidor
+2024/09/05 22:19:45 respuesta del servidor: 200 OK
+2024/09/11 17:14:15 El módulo memoria está a la escucha en el puerto :8004
+2024/09/11 17:14:15 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:15 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:18 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:18 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:21 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:21 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:24 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:24 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:27 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:27 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:30 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:30 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:33 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:33 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:36 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:36 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:39 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:39 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:42 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:42 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:45 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:45 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:48 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:48 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:51 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:51 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:54 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:54 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:14:56 Mensaje recibido {Mensaje:msj desde filesystem}
+2024/09/11 17:14:57 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:14:57 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:00 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:00 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:03 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:03 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:06 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:06 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:09 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8001/handshake": dial tcp 127.0.0.1:8001: connect: connection refused
+2024/09/11 17:15:09 Handshake fallido, esperamos 3 segundos
+2024/09/11 17:15:12 Handshake exitoso con el servidor
+2024/09/11 17:15:12 respuesta del servidor: 200 OK

@@ -1,0 +1,17 @@
+2024/09/04 18:12:43 El módulo cpu está a la escucha en el puerto :8003
+2024/09/04 18:25:16 El módulo cpu está a la escucha en el puerto :8002
+2024/09/04 18:52:01 El módulo cpu está a la escucha en el puerto :8002
+2024/09/05 16:50:56 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/05 16:50:56 error enviando mensaje a ip:127.0.0.1 puerto:8004
+2024/09/05 17:42:17 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/05 17:42:17 error enviando mensaje a ip:127.0.0.1 puerto:8004
+2024/09/05 18:38:37 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/05 18:38:37 respuesta del servidor: 200 OK
+2024/09/05 18:39:01 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/05 18:39:01 error enviando mensaje a ip:127.0.0.1 puerto:8004
+2024/09/05 22:19:34 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/05 22:19:34 Handshake exitoso con el servidor
+2024/09/05 22:19:34 respuesta del servidor: 200 OK
+2024/09/11 17:14:56 El módulo fileSystem está a la escucha en el puerto :8002
+2024/09/11 17:14:56 Handshake exitoso con el servidor
+2024/09/11 17:14:56 respuesta del servidor: 200 OK

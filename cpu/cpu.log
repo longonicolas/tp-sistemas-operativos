@@ -1,0 +1,54 @@
+2024/09/04 18:09:51 El módulo cpu está a la escucha en el puerto :8002
+2024/09/04 18:25:03 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:33:02 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:33:52 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:34:10 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:34:21 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:34:21 respuesta del servidor: 200 OK
+2024/09/04 18:51:53 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:51:53 respuesta del servidor: 200 OK
+2024/09/04 18:52:59 El módulo cpu está a la escucha en el puerto :8001
+2024/09/04 18:52:59 respuesta del servidor: 200 OK
+2024/09/04 18:54:32 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/05 16:47:37 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 16:47:37 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/09/05 17:05:07 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 17:05:14 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/05 17:07:56 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/05 17:42:05 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 17:42:05 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/09/05 18:24:53 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 18:24:58 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/05 18:38:32 Mensaje recibido {Mensaje:msj desde memoria}
+2024/09/05 22:17:42 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 22:17:42 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/05 22:17:42 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:17:45 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/05 22:17:45 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:17:48 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/05 22:17:48 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:17:51 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/05 22:17:51 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:17:54 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/05 22:17:54 Handshake fallido, esperamos 3 segundos
+2024/09/05 22:17:55 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/05 22:17:57 Handshake exitoso con el servidor
+2024/09/05 22:17:57 respuesta del servidor: 200 OK
+2024/09/05 22:19:44 El módulo CPU está a la escucha en el puerto :8001
+2024/09/05 22:19:44 Handshake exitoso con el servidor
+2024/09/05 22:19:44 respuesta del servidor: 200 OK
+2024/09/05 22:19:45 Mensaje recibido {Mensaje:msj desde memoria}
+2024/09/05 22:19:47 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/11 17:15:10 El módulo CPU está a la escucha en el puerto :8001
+2024/09/11 17:15:10 Handshake exitoso con el servidor
+2024/09/11 17:15:10 respuesta del servidor: 200 OK
+2024/09/11 17:15:10 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/11 17:15:12 Mensaje recibido {Mensaje:msj desde memoria}
+2024/09/20 16:46:02 El módulo CPU está a la escucha en el puerto :8001
+2024/09/20 16:46:02 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/20 16:46:02 Handshake fallido, esperamos 3 segundos
+2024/09/20 16:46:05 No se pudo conectar al servidor para handshake: Get "http://127.0.0.1:8003/handshake": dial tcp 127.0.0.1:8003: connect: connection refused
+2024/09/20 16:46:05 Handshake fallido, esperamos 3 segundos
+2024/09/20 16:46:08 Mensaje recibido {Mensaje:msj desde kernel}
+2024/09/20 16:46:08 Handshake exitoso con el servidor
+2024/09/20 16:46:08 respuesta del servidor: 200 OK
